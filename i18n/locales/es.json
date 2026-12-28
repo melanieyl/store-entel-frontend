@@ -5,7 +5,9 @@
     "title": "Portal de pagos"
   },
   "common": {
-    "chooseOption": "Elige una opción"
+    "chooseOption": "Elige una opción",
+    "contactNumber": "Número de contacto",
+    "continue": "Continuar"
   },
   "recharge": {
     "title": "Recargas"

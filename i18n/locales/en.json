@@ -5,7 +5,9 @@
     "title": "Payments Portal"
   },
   "common": {
-    "chooseOption": "Choose an option"
+    "chooseOption": "Choose an option",
+    "contactNumber": "Contact number",
+    "continue": "Continue"
   },
   "recharge": {
     "title": "Top-ups"
