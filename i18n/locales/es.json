@@ -1,0 +1,19 @@
+
+{
+  "app": {
+    "brand": "Entel",
+    "title": "Portal de pagos"
+  },
+  "common": {
+    "chooseOption": "Elige una opción"
+  },
+  "recharge": {
+    "title": "Recargas"
+  },
+  "invoice": {
+    "title": "Facturas"
+  },
+  "package": {
+    "title": "Paquetes"
+  }
+}

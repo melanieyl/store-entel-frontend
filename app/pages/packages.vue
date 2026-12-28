@@ -1,7 +1,6 @@
 <template>
   <div>
-    <div>factura</div>
-    <div class="flex justify-center items-center content content-center">
+     <div class="flex justify-center items-center content content-center">
       <card>
         <card-tabs />
       </card>

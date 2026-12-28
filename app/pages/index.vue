@@ -1,5 +1,5 @@
 <script setup lang="ts">
-navigateTo('/paquetes', {
+navigateTo('/packages', {
   redirectCode: 301,
 })
 </script>

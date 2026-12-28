@@ -1,3 +1,6 @@
+<script setup lang="ts">
+const { t } = useI18n();
+</script>
 <template>
   <div class="h-full">
     <div
@@ -6,7 +9,7 @@
       <div class="flex flex-col h-full px-6 pb-6s">
         <div class="flex flex-row justify-center">
           <div class="bg-purple-500 px-2 py-1 rounded-b">
-            <span class="text-white text-sm font-medium">Elige una opcion</span>
+            <span class="text-white text-sm font-medium">{{ t("common.chooseOption") }}</span>
           </div>
         </div>
         <slot />
