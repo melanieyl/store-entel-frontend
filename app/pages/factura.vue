@@ -3,7 +3,7 @@
     <div>factura</div>
     <div class="flex justify-center items-center content content-center">
       <card>
-        hola este es el contenido del card 
+        <card-tabs />
       </card>
     </div>
   </div>

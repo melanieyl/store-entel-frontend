@@ -1,9 +1,16 @@
 <template>
   <div class="h-full">
     <div
-      class="relative flex flex-col h-full p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-900 shadow shadow-slate-950/5"
+      class="relative rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-900 shadow shadow-slate-950/5"
     >
-      <slot />
+      <div class="flex flex-col h-full px-6 pb-6s">
+        <div class="flex flex-row justify-center">
+          <div class="bg-purple-500 px-2 py-1 rounded-b">
+            <span class="text-white text-sm font-medium">Elige una opcion</span>
+          </div>
+        </div>
+        <slot />
+      </div>
     </div>
   </div>
 </template>
