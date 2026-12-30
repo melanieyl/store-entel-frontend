@@ -7,11 +7,35 @@
   "common": {
     "chooseOption": "Elige una opción",
     "contactNumber": "Número de contacto",
-    "continue": "Continuar"
+    "continue": "Continuar",
+    "load": "Cargando...",
+    "select": "Seleccionar..."
   },
+  "formInvoice": {
+    "title": "Datos de Facturacion (opcional)",
+    "name": "Nombre",
+    "selectOption": "Seleccionar una opción",
+    "documentNumber": "Número de documento",
+    "complement": "Complemento",
+    "email": "Correo electrónico",
+    "documents": {
+      "ci": "Carnet de indentidad",
+      "ce": "Cedula Extranjera",
+      "od": "Otro documento",
+      "passport": "Pasaporte",
+      "license": "Licencia de conducir",
+      "nit": "Número de Identificación Tributaria (NIT)"
+
+    }
+  },
+
   "recharge": {
-    "title": "Recargas"
+    "title": "Recargas",
+    "howMuch": "¿Cuánto recargarás?",
+    "customAmount": "Monto personalizado",
+    "enterAmount": "Introduce el monto de recarga"
   },
+
   "invoice": {
     "title": "Facturas"
   },

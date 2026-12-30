@@ -1,4 +1,3 @@
-
 {
   "app": {
     "brand": "Entel",
@@ -7,10 +6,31 @@
   "common": {
     "chooseOption": "Choose an option",
     "contactNumber": "Contact number",
-    "continue": "Continue"
+    "continue": "Continue",
+    "load": "Loading...",
+    "select": "Select..."
+  },
+  "formInvoice": {
+    "title": "Billing Information (optional)",
+    "name": "Name",
+    "selectOption": "Select an option",
+    "documentNumber": "Document Number",
+    "complement": "Complement",
+    "email": "Email",
+    "documents": {
+      "ci": "National Identity Card",
+      "ce": "Foreigner's ID",
+      "od": "Other Document",
+      "passport": "Passport",
+      "license": "Driver's License",
+      "nit": "Tax Identification Number (NIT)"
+    }
   },
   "recharge": {
-    "title": "Top-ups"
+    "title": "Top-ups",
+    "howMuch": "How much would you like to top up?",
+    "customAmount": "Custom amount",
+    "enterAmount": "Enter the top-up amount"
   },
   "invoice": {
     "title": "Invoices"

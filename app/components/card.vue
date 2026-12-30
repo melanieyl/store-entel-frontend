@@ -2,7 +2,7 @@
 const { t } = useI18n();
 </script>
 <template>
-  <div class="h-full">
+  <div class="h-full max-w-3xl w-auto">
     <div
       class="relative rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-900 shadow shadow-slate-950/5"
     >

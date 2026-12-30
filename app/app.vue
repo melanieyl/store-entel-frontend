@@ -1,6 +1,7 @@
 <script setup lang="ts">
-const { setLocale } = useI18n()
-await setLocale('es')
+// TODO: Implement change language functionality (button)
+// const { setLocale } = useI18n()
+// await setLocale('en')
 </script>
 <template>
   <NuxtLayout>
