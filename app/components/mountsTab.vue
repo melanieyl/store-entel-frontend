@@ -1,12 +1,7 @@
 <script setup lang="ts">
-const mounts = [
-  { mount: 5 },
-  { mount: 10 },
-  { mount: 20 },
-  { mount: 50 },
-  { mount: 100 },
-  { mount: 200 },
-];
+const props = defineProps<{
+  mounts: { mount: number }[]
+}>()
 </script>
 
 <template>
@@ -38,6 +33,7 @@ const mounts = [
           >
         </button>
       </div>
+      <!-- TODO: este input debe d aparecer solamente si se selecciona "monto personalizado" -->
       <input
         id="contactNumber"
         type="number"
